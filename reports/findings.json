@@ -1,0 +1,650 @@
+{
+  "findings": {
+    "trend": {
+      "trend_strength": 0.9205340746667737,
+      "weekly_seasonal_strength": 0.7532249936309839,
+      "cagr_all": 0.27150327364203863,
+      "cagr_lfl": 0.2311501164331189,
+      "ytd_yoy_all": 0.09998792408223234,
+      "ytd_yoy_lfl": 0.08354644452856341,
+      "n_lfl_stores": 46,
+      "annual_totals": {
+        "2013": 140419013.9196172,
+        "2014": 209474246.3015439,
+        "2015": 240880100.65474018,
+        "2016": 288654522.9538961
+      }
+    },
+    "seasonality": {
+      "dow_index": {
+        "Mon": 0.9625911817991941,
+        "Tue": 0.8874612763017264,
+        "Wed": 0.9224866205239125,
+        "Thu": 0.7944880689262159,
+        "Fri": 0.9094282197999283,
+        "Sat": 1.217883514951507,
+        "Sun": 1.3056611176975155
+      },
+      "peak_day": "Sun",
+      "low_day": "Thu",
+      "weekend_lift": 0.4093431217110375,
+      "month_start_lift": 0.21981773485779588,
+      "payday_lift": 0.00699234413357086,
+      "december_index": 1.2249289726969406,
+      "month_index": {
+        "1": 1.0595612205859115,
+        "2": 0.9094873788433463,
+        "3": 1.0208660806823993,
+        "4": 0.9213071524334877,
+        "5": 0.9245528656231528,
+        "6": 0.96157078439061,
+        "7": 1.0057813345019104,
+        "8": 0.9167797322625092,
+        "9": 1.0241013536888093,
+        "10": 1.0034068497026778,
+        "11": 1.027656274588246,
+        "12": 1.2249289726969406
+      },
+      "most_weekly_family": "LIQUOR,WINE,BEER"
+    },
+    "families": {
+      "top5": {
+        "GROCERY I": 0.31990345987398416,
+        "BEVERAGES": 0.20207284126360367,
+        "PRODUCE": 0.11428795378274337,
+        "CLEANING": 0.09083197271117509,
+        "DAIRY": 0.06006427810951309
+      },
+      "n_for_80pct": 6,
+      "fastest": "BABY CARE",
+      "fastest_cagr": 1.8888957927647647,
+      "slowest": "HOME APPLIANCES",
+      "slowest_cagr": -0.15460538987877936,
+      "chain_cagr": 0.17388043738843595,
+      "sparse_families": [
+        "BABY CARE",
+        "BOOKS",
+        "HOME APPLIANCES",
+        "LADIESWEAR",
+        "MAGAZINES",
+        "PET SUPPLIES",
+        "SCHOOL AND OFFICE SUPPLIES"
+      ],
+      "growth_window": [
+        2014,
+        2016
+      ]
+    },
+    "intermittency": {
+      "share_series": {
+        "smooth": 0.6475869809203143,
+        "erratic": 0.16610549943883277,
+        "intermittent": 0.10044893378226712,
+        "lumpy": 0.04938271604938271,
+        "no sales": 0.03647586980920314
+      },
+      "share_volume": {
+        "smooth": 0.9682765711960146,
+        "erratic": 0.03138310544323807,
+        "intermittent": 0.00012881776570707577,
+        "lumpy": 0.0002115055950402608,
+        "no sales": 0.0
+      },
+      "hard_series_share": 0.14983164983164982,
+      "hard_volume_share": 0.00034032336074733653,
+      "dormant_series_60d": 43,
+      "never_sold_series": 53
+    },
+    "stores": {
+      "top_store": 44,
+      "top_store_avg_daily": 46869.161747479346,
+      "smallest_store": 32,
+      "size_ratio_max_min": 9.885638275625908,
+      "top10_share": 0.3760822004582105,
+      "type_share": {
+        "A": 0.3281901738055341,
+        "D": 0.3228959677621254,
+        "C": 0.14793252269331542,
+        "B": 0.1385971147981217,
+        "E": 0.06238422094090335
+      },
+      "median_sales_per_transaction": 9.45724046028728,
+      "declining_stores": [
+        2,
+        16,
+        13,
+        36,
+        33,
+        19
+      ]
+    },
+    "promotions": {
+      "promo_start": "2014-04-01",
+      "share_rows_on_promo": 0.2789087806702983,
+      "overall_uplift": 0.07879425553203867,
+      "uplift_ci": [
+        0.07366204375705054,
+        0.08395099979176601
+      ],
+      "top_family": "SCHOOL AND OFFICE SUPPLIES",
+      "top_family_uplift": 1.3300741050423563,
+      "bottom_family": "LADIESWEAR",
+      "bottom_family_uplift": -0.04690690640823281,
+      "dose": [
+        {
+          "bin": "1",
+          "uplift": -0.0003035574712105804,
+          "lo": -0.005395422379790404,
+          "hi": 0.004814375172055518,
+          "n": 27824
+        },
+        {
+          "bin": "2-3",
+          "uplift": 0.004957322442535439,
+          "lo": -0.0017355333134096984,
+          "hi": 0.011695050393840223,
+          "n": 17622
+        },
+        {
+          "bin": "4-6",
+          "uplift": 0.00808948886215366,
+          "lo": -0.0028012884708006336,
+          "hi": 0.019099208417500346,
+          "n": 9280
+        },
+        {
+          "bin": "7-10",
+          "uplift": 0.002393208544430925,
+          "lo": -0.012930104940168774,
+          "hi": 0.017954401775259754,
+          "n": 5371
+        },
+        {
+          "bin": "11-20",
+          "uplift": 0.0515932386432163,
+          "lo": 0.039231744960867676,
+          "hi": 0.06410177029548803,
+          "n": 5565
+        },
+        {
+          "bin": "21+",
+          "uplift": 0.3022358779396248,
+          "lo": 0.2922443474028593,
+          "hi": 0.31230466219598885,
+          "n": 8059
+        }
+      ],
+      "extreme_promo_rows": 1611,
+      "extreme_promo_stores": [
+        49,
+        8,
+        44
+      ]
+    },
+    "holidays": {
+      "chain_by_type": {
+        "Normal day": 1.0069553180794086,
+        "Work Day": 1.028161434056687,
+        "Event": 1.0429139743448774,
+        "Holiday": 1.1632527367759204,
+        "Transfer": 1.2446599978079151,
+        "Additional": 1.2585281587187063,
+        "Bridge": 1.2739430822981868
+      },
+      "top_event_up": [
+        "Dia del Trabajo",
+        0.5119223387452887
+      ],
+      "top_event_down": [
+        "Dia de la Madre",
+        -0.23757069664171948
+      ],
+      "store_scope_effect": {
+        "Holiday moved away": -0.05631043934616842,
+        "Normal day": 0.00032346955370710084,
+        "Local day off": 0.005764952842922,
+        "National day off": 0.09292940993933474,
+        "Regional day off": 0.1646475000706047
+      }
+    },
+    "oil": {
+      "level_spearman": -0.6113100859747694,
+      "yoy_corr": -0.14688407285413796,
+      "best_lag": 29,
+      "best_lag_corr": 0.09517499891942609,
+      "most_oil_sensitive": "LAWN AND GARDEN",
+      "most_oil_sensitive_corr": 0.7080429916759206
+    },
+    "transactions": {
+      "same_day_corr": 0.5930126230289424,
+      "lag16_corr": 0.04150500646168209,
+      "best_lag_ge16": 28,
+      "best_lag_ge16_corr": 0.37219574359138946,
+      "sales_lag16_corr": 0.450558532469605,
+      "basket_yoy": 0.051177539737693234
+    },
+    "lags": {
+      "acf_lag7": 0.7267553637332567,
+      "acf_lag14": 0.74745182560566,
+      "acf_lag364": 0.660513293964006,
+      "series_lag_corr": {
+        "7": 0.8162055620395214,
+        "14": 0.755745696459271,
+        "16": 0.641967869535054,
+        "21": 0.6940027787084527,
+        "28": 0.6381605771098985,
+        "35": 0.6182399242603424,
+        "42": 0.6213749376471751,
+        "56": 0.6296118885363967,
+        "91": 0.49179070547251585,
+        "182": 0.4499303785575205,
+        "364": 0.29405976564081127
+      },
+      "best_usable_lag": 21,
+      "best_usable_lag_corr": 0.6940027787084527
+    },
+    "baselines": {
+      "window": [
+        "2017-07-31",
+        "2017-08-15"
+      ],
+      "rmsle": {
+        "Level x weekday index": 0.5189516905654956,
+        "Flat: last 28-day mean": 0.5215880144679158,
+        "Flat: last 7-day mean": 0.5240033638096182,
+        "Same weekday, last 4 weeks": 0.531130405730008,
+        "Seasonal naive (t-364)": 0.9474371926946797
+      },
+      "best": "Level x weekday index",
+      "best_rmsle": 0.5189516905654956,
+      "best_wape": 0.10778422447649241,
+      "worst_family": "SCHOOL AND OFFICE SUPPLIES",
+      "worst_family_rmsle": 1.6449164061766939
+    },
+    "anomalies": {
+      "n_anomalous_days": 205,
+      "top_days": [
+        {
+          "date": "2016-04-18",
+          "delta_pct": 82.98792985003726,
+          "event": "Terremoto Manabi+2"
+        },
+        {
+          "date": "2016-04-21",
+          "delta_pct": 78.37485216875588,
+          "event": "Cantonizacion de Riobamba; Terremoto Manabi+5"
+        },
+        {
+          "date": "2014-07-01",
+          "delta_pct": 76.64992506185655,
+          "event": "Mundial de futbol Brasil: Octavos de Final"
+        },
+        {
+          "date": "2016-04-19",
+          "delta_pct": 70.55501567188327,
+          "event": "Terremoto Manabi+3"
+        },
+        {
+          "date": "2013-02-10",
+          "delta_pct": -40.869936421377815,
+          "event": ""
+        },
+        {
+          "date": "2014-07-02",
+          "delta_pct": 65.3868554005965,
+          "event": ""
+        }
+      ],
+      "stores_with_outages": 9,
+      "stores_with_long_outage": [
+        18,
+        24,
+        25,
+        12,
+        14,
+        30
+      ],
+      "longest_outage": {
+        "store": 18,
+        "days": 110
+      }
+    },
+    "test_preview": {
+      "start": "2017-08-16",
+      "end": "2017-08-31",
+      "n_days": 16,
+      "weekday_start": "Wed",
+      "yoy_factor": 1.1277655425279614,
+      "projected_total": 12811734.151421893,
+      "promo_share_test": 0.44083193041526375,
+      "promo_share_train_last": 0.4377455106621773,
+      "promo_share_last_year": 0.3608305274971942,
+      "ks_promo": 0.030408249158249134,
+      "holiday_days_in_test": 1,
+      "projected_daily": {
+        "2016-08-17": 818696.5496279814,
+        "2016-08-18": 651116.0234751212,
+        "2016-08-19": 765490.1646172433,
+        "2016-08-20": 934902.2247868646,
+        "2016-08-21": 1017098.0789357304,
+        "2016-08-22": 806201.506044871,
+        "2016-08-23": 745250.0009748552,
+        "2016-08-24": 760805.3500175477,
+        "2016-08-25": 625257.4965986264,
+        "2016-08-26": 729324.0285743029,
+        "2016-08-27": 892116.1518950098,
+        "2016-08-28": 968527.7768438344,
+        "2016-08-29": 757684.471875394,
+        "2016-08-30": 704527.9177027971,
+        "2016-08-31": 824881.6906651293,
+        "2016-09-01": 809854.7187865841
+      }
+    },
+    "correlation": {
+      "method": "spearman",
+      "target_corr": {
+        "days_since_open": 0.367754893619878,
+        "dcoilwtico": -0.2870778227582025,
+        "log_promo": 0.23637736758791494,
+        "is_weekend": 0.21230343057237253,
+        "dayofweek": 0.15370688752694478,
+        "trx_lag_28": 0.08085108295883194,
+        "trx_lag_21": 0.07714957151465103,
+        "is_holiday": 0.05842451492417109,
+        "month": 0.05695782713465073,
+        "day": -0.053108518688280267,
+        "is_month_start": 0.048466408873026626,
+        "trx_roll7_mean_lag16": 0.028864920107352025,
+        "trx_roll28_mean_lag16": 0.02857297492274141,
+        "trx_lag_16": 0.017012435113981376,
+        "is_payday_candidate": 0.00858376950343352,
+        "has_local_holiday": 0.006477264435335392,
+        "cluster": 0.002288830632937265
+      },
+      "redundant_pairs": [
+        [
+          "trx_lag_16",
+          "trx_roll7_mean_lag16",
+          0.9498054877503054
+        ],
+        [
+          "trx_lag_16",
+          "trx_roll28_mean_lag16",
+          0.9401933255278628
+        ],
+        [
+          "trx_lag_21",
+          "trx_lag_28",
+          0.962000488758446
+        ],
+        [
+          "trx_lag_21",
+          "trx_roll7_mean_lag16",
+          0.9535658923001764
+        ],
+        [
+          "trx_lag_21",
+          "trx_roll28_mean_lag16",
+          0.9451186814145881
+        ],
+        [
+          "trx_lag_28",
+          "trx_roll7_mean_lag16",
+          0.9345734345048213
+        ],
+        [
+          "trx_lag_28",
+          "trx_roll28_mean_lag16",
+          0.9475684700308155
+        ],
+        [
+          "trx_roll7_mean_lag16",
+          "trx_roll28_mean_lag16",
+          0.9878226011387709
+        ]
+      ]
+    }
+  },
+  "insights": [
+    {
+      "section": "overview",
+      "level": "error",
+      "text": "Section failed: ValueError: The number of FixedLocator locations (27), usually from a call to set_ticks, does not match the number of labels (54).",
+      "key": false
+    },
+    {
+      "section": "trend",
+      "level": "info",
+      "text": "Chain sales grew 27.2% per year over 2013-2016 (like-for-like stores: 23.1%), so roughly 4.0 percentage points per year come from new stores rather than organic growth.",
+      "key": true
+    },
+    {
+      "section": "trend",
+      "level": "info",
+      "text": "Latest same-period growth (Jan 1 - Aug 15): all stores 10.0%, like-for-like 8.4%.",
+      "key": false
+    },
+    {
+      "section": "trend",
+      "level": "info",
+      "text": "Trend strength = 0.92, weekly seasonality strength = 0.75 (0 = none, 1 = fully deterministic). Both are strong: lag/seasonal features will carry most of the signal.",
+      "key": false
+    },
+    {
+      "section": "seasonality",
+      "level": "info",
+      "text": "Weekend days sell 40.9% more than weekdays; strongest day is Sun (1.31x), weakest is Thu (0.79x).",
+      "key": true
+    },
+    {
+      "section": "seasonality",
+      "level": "info",
+      "text": "December runs 22.5% above the yearly mean - the single biggest seasonal peak.",
+      "key": false
+    },
+    {
+      "section": "seasonality",
+      "level": "info",
+      "text": "Days 1-3 of the month sell 22.0% more than days 4-27, while the 15th / month-end candidates show 0.7% vs other days. The 'payday on 15th/last day' hypothesis is NOT supported; the effect sits at the start of the month.",
+      "key": false
+    },
+    {
+      "section": "seasonality",
+      "level": "info",
+      "text": "LIQUOR,WINE,BEER has the most distinct weekly profile -> weekday interactions with family matter (use family x dayofweek features or per-family models).",
+      "key": false
+    },
+    {
+      "section": "families",
+      "level": "info",
+      "text": "6 of 33 families generate 80% of sales; the top 3 (GROCERY I, BEVERAGES, PRODUCE) alone are 63.6%. Forecast accuracy on the big families dominates any volume-weighted metric.",
+      "key": true
+    },
+    {
+      "section": "families",
+      "level": "info",
+      "text": "Fastest-growing family BABY CARE (188.9% CAGR 2014-2016); weakest HOME APPLIANCES (-15.5%) vs chain 17.4%.",
+      "key": false
+    },
+    {
+      "section": "families",
+      "level": "warn",
+      "text": "7 families are zero on >50% of trading days (BABY CARE, BOOKS, HOME APPLIANCES, LADIESWEAR, MAGAZINES...): treat as sparse/intermittent demand.",
+      "key": false
+    },
+    {
+      "section": "intermittency",
+      "level": "info",
+      "text": "15.0% of series are intermittent or lumpy, yet they hold only 0.0% of sales volume; smooth series are 64.8% of series but 96.8% of volume.",
+      "key": true
+    },
+    {
+      "section": "intermittency",
+      "level": "warn",
+      "text": "43 series have not sold for 60+ days at the end of train and 53 never sold at all: predict 0 for them by rule instead of letting a model guess.",
+      "key": false
+    },
+    {
+      "section": "stores",
+      "level": "info",
+      "text": "Store #44 is the largest (46,869/day), 10x the smallest; the top 10 stores generate 37.6% of sales.",
+      "key": true
+    },
+    {
+      "section": "stores",
+      "level": "info",
+      "text": "Type A contributes 32.8% of sales.",
+      "key": false
+    },
+    {
+      "section": "stores",
+      "level": "warn",
+      "text": "6 of 53 stores with full history are shrinking vs last year (#2, #16, #13, #36...) - watch for level shifts.",
+      "key": false
+    },
+    {
+      "section": "promotions",
+      "level": "info",
+      "text": "On promotion days a series sells 7.9% more than on non-promotion days of the same store x family x month (95% CI 7.4% to 8.4%), after removing weekday effects. 27.9% of rows after 2014-04-01 carry a promotion.",
+      "key": true
+    },
+    {
+      "section": "promotions",
+      "level": "info",
+      "text": "Strongest uplift: SCHOOL AND OFFICE SUPPLIES (133.0%); weakest: LADIESWEAR (-4.7%). The effect is family-specific -> let the model interact onpromotion with family.",
+      "key": false
+    },
+    {
+      "section": "promotions",
+      "level": "info",
+      "text": "Dose-response: 1 items -> -0%, 2-3 items -> +0%, 4-6 items -> +1%, 7-10 items -> +0%, 11-20 items -> +5%, 21+ items -> +30%. Use log1p(onpromotion) rather than the raw count.",
+      "key": false
+    },
+    {
+      "section": "promotions",
+      "level": "warn",
+      "text": "This is an association, not causality: promotions are targeted at items/days with expected demand, so the true causal lift is probably smaller.",
+      "key": false
+    },
+    {
+      "section": "promotions",
+      "level": "warn",
+      "text": "1,611 rows have >200 items on promotion (mostly store(s) #49, #8, #44) - extreme values, consider capping or clipping.",
+      "key": false
+    },
+    {
+      "section": "holidays",
+      "level": "info",
+      "text": "Largest positive event: Dia del Trabajo (51.2%); largest drop: Dia de la Madre (-23.8%) vs a normal same-weekday baseline.",
+      "key": true
+    },
+    {
+      "section": "holidays",
+      "level": "info",
+      "text": "A plain national 'Holiday' day moves chain sales by 16.3% - a material effect.",
+      "key": false
+    },
+    {
+      "section": "holidays",
+      "level": "info",
+      "text": "Store-level effect vs own baseline: Holiday moved away -5.6%, Normal day +0.0%, Local day off +0.6%, National day off +9.3%, Regional day off +16.5%.",
+      "key": false
+    },
+    {
+      "section": "oil",
+      "level": "info",
+      "text": "Level correlation is -0.61 but it is mostly two opposite trends; on a YoY basis it is -0.15, and on detrended daily data the strongest link is only 0.10 (lag 29d).",
+      "key": true
+    },
+    {
+      "section": "oil",
+      "level": "info",
+      "text": "Oil is a slow macro variable, not a daily driver: keep it as a low-priority feature (trees can ignore it) and check importance.",
+      "key": false
+    },
+    {
+      "section": "transactions",
+      "level": "info",
+      "text": "Same-day transactions explain sales very well (within-store r = 0.59) - but they are NOT known for the test period. At lag 16 the correlation falls to 0.04; the best usable lag (>=16) is 28 days (r = 0.37).",
+      "key": true
+    },
+    {
+      "section": "transactions",
+      "level": "info",
+      "text": "Lags that are multiples of 7 beat the others (weekly pattern): use lag 21/28/35 rather than 16-20. Sales' own lag-16 correlation is 0.45, so transaction lags add information only if they beat that.",
+      "key": false
+    },
+    {
+      "section": "transactions",
+      "level": "info",
+      "text": "Basket value (sales per transaction) changed 5.1% over the last 12 months: part of growth is basket size/prices, not traffic.",
+      "key": false
+    },
+    {
+      "section": "lags",
+      "level": "info",
+      "text": "Chain sales are strongly weekly (ACF lag 7 = 0.73, lag 14 = 0.75). Across series the best lag usable at a 16-day horizon is 21 days (r = 0.69); same-weekday-last-year (364) gives 0.29.",
+      "key": true
+    },
+    {
+      "section": "lags",
+      "level": "info",
+      "text": "Build features from lags 21/28/35/42 + rolling means shifted by >= 16 days, and add lag 364 if the validation score improves (it costs one year of history).",
+      "key": false
+    },
+    {
+      "section": "baselines",
+      "level": "info",
+      "text": "On the last 16 days of train (2017-07-31 to 2017-08-15) the best naive method is 'Level x weekday index' with RMSLE 0.519 (worst: 0.947). Any ML model that does not beat this on the same window adds no value.",
+      "key": true
+    },
+    {
+      "section": "baselines",
+      "level": "info",
+      "text": "The hardest family for baselines is SCHOOL AND OFFICE SUPPLIES (RMSLE 1.64): usually sparse/intermittent demand where RMSLE is driven by zeros.",
+      "key": false
+    },
+    {
+      "section": "anomalies",
+      "level": "info",
+      "text": "205 days deviate by more than 3.5 robust sigma from the expected level; the most extreme are 2016-04-18 (+83%), 2016-04-21 (+78%), 2014-07-01 (+77%), 2016-04-19 (+71%). Review them against known events before deciding to clip or flag.",
+      "key": true
+    },
+    {
+      "section": "anomalies",
+      "level": "warn",
+      "text": "6 store(s) had an outage of 7+ consecutive zero-sales days (longest: store #18, 110 days) - likely renovation/closure. Mask these days in the training loss rather than learning zeros.",
+      "key": false
+    },
+    {
+      "section": "test_preview",
+      "level": "info",
+      "text": "The test window is 16 days (2017-08-16 to 2017-08-31, starts on a Wed); 1 day(s) carry a holiday flag in at least one store.",
+      "key": false
+    },
+    {
+      "section": "test_preview",
+      "level": "info",
+      "text": "Sanity projection: last-year same-weekday sales x YoY factor 1.128 = 12.8M for the whole window. The sum of your final predictions should land within a few percent of it - a large gap means a bug or an unexplained shift.",
+      "key": true
+    },
+    {
+      "section": "test_preview",
+      "level": "info",
+      "text": "Promotion level: 44.1% of test rows on promo vs 43.8% in the last 16 train days (KS = 0.03). Distribution is stable.",
+      "key": false
+    },
+    {
+      "section": "correlation",
+      "level": "info",
+      "text": "Within-series, the strongest linear/rank links to sales are days_since_open (+0.37), dcoilwtico (-0.29), log_promo (+0.24), is_weekend (+0.21).",
+      "key": true
+    },
+    {
+      "section": "correlation",
+      "level": "info",
+      "text": "8 feature pairs have |corr| > 0.9 (e.g. trx_lag_16 / trx_roll7_mean_lag16): harmless for trees, but drop duplicates for linear/NN models.",
+      "key": false
+    }
+  ]
+}

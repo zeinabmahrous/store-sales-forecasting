@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Environment variables
+.env
+.env.*
+
+# MLflow
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# System
+.DS_Store
+Thumbs.db

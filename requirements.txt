@@ -1,0 +1,8 @@
+pandas>=2.1
+numpy
+pyarrow
+matplotlib
+seaborn
+scipy
+statsmodels
+mlflow
